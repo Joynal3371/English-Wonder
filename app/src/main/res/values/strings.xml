@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">EnglishWonder</string>
+    <string name="hero_banner_desc">Kids playing in a sunny park inviting you to learn English</string>
+    <string name="btn_learning_title">Learn English</string>
+    <string name="btn_learning_subtitle">Explore categories &amp; picture words</string>
+    <string name="btn_learning_short_subtitle">Picture words</string>
+    <string name="btn_quiz_title">Play Quizzes</string>
+    <string name="btn_quiz_subtitle">Fun word games</string>
+    <string name="btn_quiz_short_subtitle">Word games</string>
+    <string name="home_girl_bubble">Hi! Let\'s learn English!</string>
+    <string name="home_boy_bubble">Come play fun quizzes!</string>
+    <string name="home_cute_greeting">Hi friend! Welcome to English Wonder! Tap Learn English or Play Quizzes to begin!</string>
+    <string name="pronounce_word">Pronounce word</string>
+    <string name="prev_word">Previous word</string>
+    <string name="next_word">Next word</string>
+    <string name="back_button">Go back</string>
+    <string name="categories_title">Categories</string>
+    <string name="quizzes_title">Quizzes</string>
+    <string name="all_categories_btn">All Categories</string>
+    <string name="select_category_btn">Select a Category</string>
+    <string name="home_tagline">Play, listen &amp; learn English every day</string>
+    <string name="categories_subtitle">Explore 36 fun picture topics</string>
+    <string name="category_word_count">%1$d words</string>
+</resources>

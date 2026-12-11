@@ -1,0 +1,6 @@
+{
+  "name": "EnglishWonder",
+  "description": "Interactive kids English learning app featuring 559 words across 36 categories with realistic images, clear speech pronunciation, swipeable flashcards, and customizable quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
