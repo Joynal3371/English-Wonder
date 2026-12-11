@@ -1,7 +1,5 @@
 package com.example.model
 
-import androidx.compose.ui.graphics.vector.ImageVector
-
 data class WordCategory(
     val id: String,
     val index: Int,
@@ -9,7 +7,6 @@ data class WordCategory(
     val subtitle: String,
     val accentColorHex: Long,
     val containerColorHex: Long,
-    val icon: ImageVector,
     val badgeEmoji: String,
     val words: List<WordItem>
 )

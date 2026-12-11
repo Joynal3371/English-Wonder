@@ -1,14 +1,5 @@
 package com.example.data
 
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.CompareArrows
-import androidx.compose.material.icons.filled.Brush
-import androidx.compose.material.icons.filled.LocationCity
-import androidx.compose.material.icons.filled.MusicNote
-import androidx.compose.material.icons.filled.SportsSoccer
-import androidx.compose.material.icons.filled.Traffic
-import androidx.compose.material.icons.filled.Warning
-import androidx.compose.material.icons.filled.Work
 import com.example.model.WordCategory
 import com.example.model.WordItem
 
@@ -31,7 +22,6 @@ object VocabularyPart5 {
         subtitle: String,
         accentHex: Long,
         containerHex: Long,
-        icon: androidx.compose.ui.graphics.vector.ImageVector,
         badgeEmoji: String,
         startId: Int,
         rawWords: List<RawWord>
@@ -58,7 +48,6 @@ object VocabularyPart5 {
             subtitle = subtitle,
             accentColorHex = accentHex,
             containerColorHex = containerHex,
-            icon = icon,
             badgeEmoji = badgeEmoji,
             words = items
         )
@@ -73,7 +62,6 @@ object VocabularyPart5 {
             subtitle = "Community helpers & professions",
             accentHex = 0xFF0284C7,
             containerHex = 0xFFE0F2FE,
-            icon = Icons.Filled.Work,
             badgeEmoji = "👩‍⚕️",
             startId = 401,
             rawWords = listOf(
@@ -108,7 +96,6 @@ object VocabularyPart5 {
             subtitle = "Team games, tracks & active play",
             accentHex = 0xFF16A34A,
             containerHex = 0xFFDCFCE7,
-            icon = Icons.Filled.SportsSoccer,
             badgeEmoji = "⚽",
             startId = 421,
             rawWords = listOf(
@@ -136,7 +123,6 @@ object VocabularyPart5 {
             subtitle = "Crafts, games & outdoor pastimes",
             accentHex = 0xFF0D9488,
             containerHex = 0xFFCCFBF1,
-            icon = Icons.Filled.Brush,
             badgeEmoji = "🎨",
             startId = 431,
             rawWords = listOf(
@@ -158,7 +144,6 @@ object VocabularyPart5 {
             subtitle = "Strings, keys, horns & percussion",
             accentHex = 0xFF9333EA,
             containerHex = 0xFFF3E8FF,
-            icon = Icons.Filled.MusicNote,
             badgeEmoji = "🎹",
             startId = 441,
             rawWords = listOf(
@@ -193,7 +178,6 @@ object VocabularyPart5 {
             subtitle = "Buildings, parks & landmarks we visit",
             accentHex = 0xFF0D9488,
             containerHex = 0xFFCCFBF1,
-            icon = Icons.Filled.LocationCity,
             badgeEmoji = "🏫",
             startId = 461,
             rawWords = listOf(
@@ -228,7 +212,6 @@ object VocabularyPart5 {
             subtitle = "Comparing size, speed, temperature & feel",
             accentHex = 0xFF4F46E5,
             containerHex = 0xFFE0E7FF,
-            icon = Icons.AutoMirrored.Filled.CompareArrows,
             badgeEmoji = "⚖️",
             startId = 481,
             rawWords = listOf(
@@ -263,7 +246,6 @@ object VocabularyPart5 {
             subtitle = "Traffic signals, street signs & safety rules",
             accentHex = 0xFFDC2626,
             containerHex = 0xFFFEE2E2,
-            icon = Icons.Filled.Traffic,
             badgeEmoji = "🛑",
             startId = 521,
             rawWords = listOf(
@@ -298,7 +280,6 @@ object VocabularyPart5 {
             subtitle = "Danger, toxic, flammable & safety warnings",
             accentHex = 0xFFD97706,
             containerHex = 0xFFFEF3C7,
-            icon = Icons.Filled.Warning,
             badgeEmoji = "⚠️",
             startId = 541,
             rawWords = listOf(

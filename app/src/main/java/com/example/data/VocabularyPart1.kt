@@ -1,13 +1,5 @@
 package com.example.data
 
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Agriculture
-import androidx.compose.material.icons.filled.BugReport
-import androidx.compose.material.icons.filled.CrueltyFree
-import androidx.compose.material.icons.filled.Eco
-import androidx.compose.material.icons.filled.FlutterDash
-import androidx.compose.material.icons.filled.Pets
-import androidx.compose.material.icons.filled.Water
 import com.example.model.WordCategory
 import com.example.model.WordItem
 
@@ -30,7 +22,6 @@ object VocabularyPart1 {
         subtitle: String,
         accentHex: Long,
         containerHex: Long,
-        icon: androidx.compose.ui.graphics.vector.ImageVector,
         badgeEmoji: String,
         startId: Int,
         rawWords: List<RawWord>
@@ -57,7 +48,6 @@ object VocabularyPart1 {
             subtitle = subtitle,
             accentColorHex = accentHex,
             containerColorHex = containerHex,
-            icon = icon,
             badgeEmoji = badgeEmoji,
             words = items
         )
@@ -72,7 +62,6 @@ object VocabularyPart1 {
             subtitle = "Jungle, savanna & forest creatures",
             accentHex = 0xFFD97706,
             containerHex = 0xFFFEF3C7,
-            icon = Icons.Filled.Pets,
             badgeEmoji = "🦁",
             startId = 1,
             rawWords = listOf(
@@ -107,7 +96,6 @@ object VocabularyPart1 {
             subtitle = "Helpful animals raised on the farm",
             accentHex = 0xFF16A34A,
             containerHex = 0xFFDCFCE7,
-            icon = Icons.Filled.Agriculture,
             badgeEmoji = "🐮",
             startId = 21,
             rawWords = listOf(
@@ -134,7 +122,6 @@ object VocabularyPart1 {
             subtitle = "Friendly animal companions at home",
             accentHex = 0xFF0D9488,
             containerHex = 0xFFCCFBF1,
-            icon = Icons.Filled.CrueltyFree,
             badgeEmoji = "🐶",
             startId = 21,
             rawWords = listOf(
@@ -157,7 +144,6 @@ object VocabularyPart1 {
             subtitle = "Amazing animals beneath the waves",
             accentHex = 0xFF0284C7,
             containerHex = 0xFFE0F2FE,
-            icon = Icons.Filled.Water,
             badgeEmoji = "🐬",
             startId = 41,
             rawWords = listOf(
@@ -192,7 +178,6 @@ object VocabularyPart1 {
             subtitle = "Feathered flyers from sky & trees",
             accentHex = 0xFF7C3AED,
             containerHex = 0xFFEDE9FE,
-            icon = Icons.Filled.FlutterDash,
             badgeEmoji = "🦅",
             startId = 61,
             rawWords = listOf(
@@ -217,7 +202,6 @@ object VocabularyPart1 {
             subtitle = "Tiny bugs & garden crawlers",
             accentHex = 0xFF9333EA,
             containerHex = 0xFFF3E8FF,
-            icon = Icons.Filled.BugReport,
             badgeEmoji = "🦋",
             startId = 71,
             rawWords = listOf(
@@ -242,7 +226,6 @@ object VocabularyPart1 {
             subtitle = "Sweet, juicy & colorful fruits",
             accentHex = 0xFFE11D48,
             containerHex = 0xFFFFE4E6,
-            icon = Icons.Filled.Eco,
             badgeEmoji = "🍎",
             startId = 81,
             rawWords = listOf(

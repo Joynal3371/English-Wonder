@@ -1,13 +1,5 @@
 package com.example.data
 
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Chair
-import androidx.compose.material.icons.filled.DirectionsCar
-import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.Kitchen
-import androidx.compose.material.icons.filled.Park
-import androidx.compose.material.icons.filled.School
-import androidx.compose.material.icons.filled.WbSunny
 import com.example.model.WordCategory
 import com.example.model.WordItem
 
@@ -30,7 +22,6 @@ object VocabularyPart3 {
         subtitle: String,
         accentHex: Long,
         containerHex: Long,
-        icon: androidx.compose.ui.graphics.vector.ImageVector,
         badgeEmoji: String,
         startId: Int,
         rawWords: List<RawWord>
@@ -57,7 +48,6 @@ object VocabularyPart3 {
             subtitle = subtitle,
             accentColorHex = accentHex,
             containerColorHex = containerHex,
-            icon = icon,
             badgeEmoji = badgeEmoji,
             words = items
         )
@@ -72,7 +62,6 @@ object VocabularyPart3 {
             subtitle = "Beds, chairs, tables & desks",
             accentHex = 0xFFB45309,
             containerHex = 0xFFFEF3C7,
-            icon = Icons.Filled.Chair,
             badgeEmoji = "🛋️",
             startId = 201,
             rawWords = listOf(
@@ -94,7 +83,6 @@ object VocabularyPart3 {
             subtitle = "Rooms, fixtures & around the house",
             accentHex = 0xFFD97706,
             containerHex = 0xFFFEF3C7,
-            icon = Icons.Filled.Home,
             badgeEmoji = "🏠",
             startId = 206,
             rawWords = listOf(
@@ -122,7 +110,6 @@ object VocabularyPart3 {
             subtitle = "Dishes, utensils & cooking tools",
             accentHex = 0xFF0891B2,
             containerHex = 0xFFCFFAFE,
-            icon = Icons.Filled.Kitchen,
             badgeEmoji = "🍽️",
             startId = 221,
             rawWords = listOf(
@@ -157,7 +144,6 @@ object VocabularyPart3 {
             subtitle = "Books, stationery & learning tools",
             accentHex = 0xFF2563EB,
             containerHex = 0xFFDBEAFE,
-            icon = Icons.Filled.School,
             badgeEmoji = "✏️",
             startId = 241,
             rawWords = listOf(
@@ -192,7 +178,6 @@ object VocabularyPart3 {
             subtitle = "Cars, trains, planes & boats",
             accentHex = 0xFFDC2626,
             containerHex = 0xFFFEE2E2,
-            icon = Icons.Filled.DirectionsCar,
             badgeEmoji = "🚂",
             startId = 261,
             rawWords = listOf(
@@ -227,7 +212,6 @@ object VocabularyPart3 {
             subtitle = "Trees, mountains, rivers & night skies",
             accentHex = 0xFF059669,
             containerHex = 0xFFD1FAE5,
-            icon = Icons.Filled.Park,
             badgeEmoji = "🌳",
             startId = 282,
             rawWords = listOf(
@@ -254,7 +238,6 @@ object VocabularyPart3 {
             subtitle = "Sunshine, clouds, rain & snow",
             accentHex = 0xFF0284C7,
             containerHex = 0xFFE0F2FE,
-            icon = Icons.Filled.WbSunny,
             badgeEmoji = "🌈",
             startId = 281,
             rawWords = listOf(

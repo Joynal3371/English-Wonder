@@ -27,7 +27,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.automirrored.filled.VolumeUp
+import com.example.ui.components.AppIcons
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -378,7 +378,7 @@ private fun WordFlashcard(
                     .testTag("speaker_button")
             ) {
                 Icon(
-                    imageVector = Icons.AutoMirrored.Filled.VolumeUp,
+                    imageVector = AppIcons.VolumeUp,
                     contentDescription = stringResource(R.string.pronounce_word),
                     tint = Color.White,
                     modifier = Modifier.size(34.dp)

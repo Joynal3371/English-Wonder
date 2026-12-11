@@ -1,13 +1,5 @@
 package com.example.data
 
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AccessibilityNew
-import androidx.compose.material.icons.filled.Checkroom
-import androidx.compose.material.icons.filled.FamilyRestroom
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.filled.Grass
-import androidx.compose.material.icons.filled.Groups
-import androidx.compose.material.icons.filled.Restaurant
 import com.example.model.WordCategory
 import com.example.model.WordItem
 
@@ -30,7 +22,6 @@ object VocabularyPart2 {
         subtitle: String,
         accentHex: Long,
         containerHex: Long,
-        icon: androidx.compose.ui.graphics.vector.ImageVector,
         badgeEmoji: String,
         startId: Int,
         rawWords: List<RawWord>
@@ -57,7 +48,6 @@ object VocabularyPart2 {
             subtitle = subtitle,
             accentColorHex = accentHex,
             containerColorHex = containerHex,
-            icon = icon,
             badgeEmoji = badgeEmoji,
             words = items
         )
@@ -72,7 +62,6 @@ object VocabularyPart2 {
             subtitle = "Healthy garden greens & roots",
             accentHex = 0xFF15803D,
             containerHex = 0xFFDCFCE7,
-            icon = Icons.Filled.Grass,
             badgeEmoji = "🥕",
             startId = 101,
             rawWords = listOf(
@@ -107,7 +96,6 @@ object VocabularyPart2 {
             subtitle = "Everyday meals, snacks & treats",
             accentHex = 0xFFEA580C,
             containerHex = 0xFFFFEDD5,
-            icon = Icons.Filled.Restaurant,
             badgeEmoji = "🍕",
             startId = 121,
             rawWords = listOf(
@@ -142,7 +130,6 @@ object VocabularyPart2 {
             subtitle = "How we see, hear, move & smile",
             accentHex = 0xFFDB2777,
             containerHex = 0xFFFCE7F3,
-            icon = Icons.Filled.AccessibilityNew,
             badgeEmoji = "🖐️",
             startId = 141,
             rawWords = listOf(
@@ -176,7 +163,6 @@ object VocabularyPart2 {
             subtitle = "Heart, brain, lungs & body systems",
             accentHex = 0xFFE11D48,
             containerHex = 0xFFFFE4E6,
-            icon = Icons.Filled.Favorite,
             badgeEmoji = "🫀",
             startId = 500,
             rawWords = listOf(
@@ -211,7 +197,6 @@ object VocabularyPart2 {
             subtitle = "Clothes, shoes & weather gear",
             accentHex = 0xFF4F46E5,
             containerHex = 0xFFE0E7FF,
-            icon = Icons.Filled.Checkroom,
             badgeEmoji = "👕",
             startId = 161,
             rawWords = listOf(
@@ -246,7 +231,6 @@ object VocabularyPart2 {
             subtitle = "Parents, siblings & close relatives",
             accentHex = 0xFF0D9488,
             containerHex = 0xFFCCFBF1,
-            icon = Icons.Filled.FamilyRestroom,
             badgeEmoji = "👨‍👩‍👧‍👦",
             startId = 181,
             rawWords = listOf(
@@ -273,7 +257,6 @@ object VocabularyPart2 {
             subtitle = "Friends, neighbors & kids around us",
             accentHex = 0xFF0284C7,
             containerHex = 0xFFE0F2FE,
-            icon = Icons.Filled.Groups,
             badgeEmoji = "🤝",
             startId = 191,
             rawWords = listOf(

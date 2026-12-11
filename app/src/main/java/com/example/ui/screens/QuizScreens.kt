@@ -26,13 +26,10 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.automirrored.filled.VolumeUp
-import androidx.compose.material.icons.filled.AllInclusive
-import androidx.compose.material.icons.filled.Cancel
-import androidx.compose.material.icons.filled.Category
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Star
+import com.example.ui.components.AppIcons
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
@@ -157,7 +154,7 @@ fun QuizHubScreen(
                 TactileActionButton(
                     title = stringResource(R.string.all_categories_btn),
                     subtitle = "Mixed questions from every topic",
-                    icon = Icons.Filled.AllInclusive,
+                    icon = AppIcons.AllInclusive,
                     gradientColors = listOf(Color(0xFFF97316), Color(0xFFFBBF24)),
                     lipColor = Color(0xFFEA580C),
                     onClick = onStartAllCategoriesQuiz,
@@ -170,7 +167,7 @@ fun QuizHubScreen(
                     TactileActionButton(
                         title = stringResource(R.string.select_category_btn),
                         subtitle = "Pick one category to play",
-                        icon = Icons.Filled.Category,
+                        icon = AppIcons.Category,
                         gradientColors = listOf(Color(0xFF7C3AED), Color(0xFF2563EB)),
                         lipColor = Color(0xFF5B21B6),
                         onClick = onSelectSpecificCategoryClick,
@@ -393,7 +390,7 @@ fun ActiveQuizScreen(
                             .testTag("quiz_question_speaker")
                     ) {
                         Icon(
-                            imageVector = Icons.AutoMirrored.Filled.VolumeUp,
+                            imageVector = AppIcons.VolumeUp,
                             contentDescription = stringResource(R.string.pronounce_word),
                             tint = Color.White,
                             modifier = Modifier.size(26.dp)
@@ -460,7 +457,7 @@ fun ActiveQuizScreen(
                                     )
                                 } else if (isSelected) {
                                     Icon(
-                                        imageVector = Icons.Filled.Cancel,
+                                        imageVector = AppIcons.Cancel,
                                         contentDescription = "Incorrect",
                                         tint = Color(0xFFF43F5E),
                                         modifier = Modifier.size(24.dp)

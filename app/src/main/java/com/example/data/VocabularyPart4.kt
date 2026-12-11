@@ -1,13 +1,5 @@
 package com.example.data
 
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.DirectionsRun
-import androidx.compose.material.icons.filled.Calculate
-import androidx.compose.material.icons.filled.Category
-import androidx.compose.material.icons.filled.EmojiEmotions
-import androidx.compose.material.icons.filled.FormatListNumbered
-import androidx.compose.material.icons.filled.Palette
-import androidx.compose.material.icons.filled.RocketLaunch
 import com.example.model.WordCategory
 import com.example.model.WordItem
 
@@ -30,7 +22,6 @@ object VocabularyPart4 {
         subtitle: String,
         accentHex: Long,
         containerHex: Long,
-        icon: androidx.compose.ui.graphics.vector.ImageVector,
         badgeEmoji: String,
         startId: Int,
         rawWords: List<RawWord>
@@ -57,7 +48,6 @@ object VocabularyPart4 {
             subtitle = subtitle,
             accentColorHex = accentHex,
             containerColorHex = containerHex,
-            icon = icon,
             badgeEmoji = badgeEmoji,
             words = items
         )
@@ -72,7 +62,6 @@ object VocabularyPart4 {
             subtitle = "Planets, galaxies & space exploration",
             accentHex = 0xFF4338CA,
             containerHex = 0xFFE0E7FF,
-            icon = Icons.Filled.RocketLaunch,
             badgeEmoji = "🪐",
             startId = 301,
             rawWords = listOf(
@@ -107,7 +96,6 @@ object VocabularyPart4 {
             subtitle = "Bright shades all around us",
             accentHex = 0xFFD946EF,
             containerHex = 0xFFFAE8FF,
-            icon = Icons.Filled.Palette,
             badgeEmoji = "🎨",
             startId = 321,
             rawWords = listOf(
@@ -132,7 +120,6 @@ object VocabularyPart4 {
             subtitle = "Circles, stars & fun geometry",
             accentHex = 0xFF7C3AED,
             containerHex = 0xFFEDE9FE,
-            icon = Icons.Filled.Category,
             badgeEmoji = "🔺",
             startId = 331,
             rawWords = listOf(
@@ -157,7 +144,6 @@ object VocabularyPart4 {
             subtitle = "Counting from zero to one hundred",
             accentHex = 0xFF0284C7,
             containerHex = 0xFFE0F2FE,
-            icon = Icons.Filled.FormatListNumbered,
             badgeEmoji = "🔢",
             startId = 341,
             rawWords = listOf(
@@ -186,7 +172,6 @@ object VocabularyPart4 {
             subtitle = "Adding, subtracting & equal parts",
             accentHex = 0xFF0F766E,
             containerHex = 0xFFCCFBF1,
-            icon = Icons.Filled.Calculate,
             badgeEmoji = "➕",
             startId = 355,
             rawWords = listOf(
@@ -207,7 +192,6 @@ object VocabularyPart4 {
             subtitle = "Everyday actions we do & play",
             accentHex = 0xFFEA580C,
             containerHex = 0xFFFFEDD5,
-            icon = Icons.AutoMirrored.Filled.DirectionsRun,
             badgeEmoji = "🏃",
             startId = 361,
             rawWords = listOf(
@@ -242,7 +226,6 @@ object VocabularyPart4 {
             subtitle = "Expressing how we feel inside",
             accentHex = 0xFFE11D48,
             containerHex = 0xFFFFE4E6,
-            icon = Icons.Filled.EmojiEmotions,
             badgeEmoji = "😊",
             startId = 381,
             rawWords = listOf(

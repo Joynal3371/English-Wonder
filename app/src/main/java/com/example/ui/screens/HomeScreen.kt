@@ -30,9 +30,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.MenuBook
-import androidx.compose.material.icons.filled.Quiz
+import com.example.ui.components.AppIcons
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -129,7 +127,7 @@ fun HomeScreen(
             ) {
                 VideoOverlayActionPill(
                     title = stringResource(R.string.btn_learning_title),
-                    icon = Icons.AutoMirrored.Filled.MenuBook,
+                    icon = AppIcons.MenuBook,
                     gradientColors = listOf(Color(0xFF3B82F6), Color(0xFF1D4ED8)),
                     lipColor = Color(0xFF1E40AF),
                     onClick = onStartLearningClick,
@@ -140,7 +138,7 @@ fun HomeScreen(
 
                 VideoOverlayActionPill(
                     title = stringResource(R.string.btn_quiz_title),
-                    icon = Icons.Filled.Quiz,
+                    icon = AppIcons.Quiz,
                     gradientColors = listOf(Color(0xFFF59E0B), Color(0xFFEA580C)),
                     lipColor = Color(0xFFC2410C),
                     onClick = onStartQuizClick,
