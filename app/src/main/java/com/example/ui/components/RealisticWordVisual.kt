@@ -1,6 +1,7 @@
 package com.example.ui.components
 
 import android.content.Context
+import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.util.LruCache
 import androidx.compose.foundation.Canvas
@@ -22,6 +23,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
@@ -37,7 +39,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 private object BundledWordPhotoStore {
-    private val cache = LruCache<Int, ImageBitmap>(48)
+    private val cache = LruCache<Int, ImageBitmap>(36)
 
     @Volatile
     private var assetIndex: Map<Int, String>? = null
@@ -55,8 +57,13 @@ private object BundledWordPhotoStore {
         cache.get(wordId)?.let { return it }
         val fileName = getAssetFileName(context, wordId) ?: return null
         return try {
+            val options = BitmapFactory.Options().apply {
+                inPreferredConfig = Bitmap.Config.ARGB_8888
+                inDither = false
+                inScaled = false
+            }
             context.assets.open("words/$fileName").use { stream ->
-                BitmapFactory.decodeStream(stream)?.asImageBitmap()?.also { img ->
+                BitmapFactory.decodeStream(stream, null, options)?.asImageBitmap()?.also { img ->
                     cache.put(wordId, img)
                 }
             }
@@ -147,6 +154,7 @@ fun RealisticWordVisual(
                 bitmap = photo,
                 contentDescription = wordItem.word,
                 contentScale = contentScale,
+                filterQuality = FilterQuality.High,
                 modifier = Modifier.fillMaxSize()
             )
         } else if (!hasBundledPhoto) {
